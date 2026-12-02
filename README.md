@@ -1,6 +1,6 @@
 # Do Rotten Tomatoes Scores Predict Box Office Revenue? A Python Model
 
-A Python version of the Excel model behind our ECMT 463 (Texas A&M) project, *Do Rotten
+A Python version of the Excel model behind the ECMT 463 (Texas A&M) project, *Do Rotten
 Tomato Critic Ratings Predict Box Office Success? An Empirical Analysis of Critic Scores
 and Gross Worldwide Revenue*, by Ava Kimberly and Lauren Benton.
 
