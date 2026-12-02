@@ -9,7 +9,7 @@ statistics, genre counts, correlations, median-split Welch t-tests, the simple a
 multiple OLS regressions, descriptive statistics, and the charts. It reproduces the
 workbook's results exactly, and it can also run with the workbook's known errors fixed.
 
-Disclaimer: I used an AI coding assistant (Claude Code) to port my Excel model, then verified every output against the original workbook.
+Disclaimer: I used an AI coding assistant (Claude Code) to port the Excel model Ava and I built, then verified every output against the original workbook
 
 ## Research question
 
