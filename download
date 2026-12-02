@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# written by verify/run_check.py on each run
+verify/actual.json
+verify/report.json
+
+# Excel lock files
+~$*.xlsx
